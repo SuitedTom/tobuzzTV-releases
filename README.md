@@ -35,20 +35,6 @@ tobuzzTV is a free streaming app for Android. It brings movies, shows, anime and
 > [!NOTE]
 > This repository is where official builds and updates are published. The app's source code is not included here.
 
-<!--
-## Screenshots
-
-Add your images to readme-images/, then remove this comment wrapper.
-
-<div align="center">
-
-| Home | Details | Player |
-|:---:|:---:|:---:|
-| <img src="readme-images/home.png" width="240"> | <img src="readme-images/details.png" width="240"> | <img src="readme-images/player.png" width="240"> |
-
-</div>
--->
-
 ## Features
 
 <p align="center">
