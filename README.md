@@ -1,191 +1,189 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SuitedTom/tobuzzTV-releases/main/readme-images/app-icon.png" width="120" alt="tobuzzTV">
 
-  <h1>tobuzzTV</h1>
+<img src="readme-images/flag.png" width="460" alt="tobuzzTV pirate flag">
 
-  Official Android release distribution for tobuzzTV.
+# tobuzzTV
 
-  [![Latest Release](https://img.shields.io/github/v/release/SuitedTom/tobuzzTV-releases?style=for-the-badge&label=Release&color=FF4D57&logo=github)](https://github.com/SuitedTom/tobuzzTV-releases/releases/latest)
+### Movies, TV shows, anime and live sports on your phone, tablet or TV
 
-  [![Platform](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#)
-  [![Platform](https://img.shields.io/badge/Android_TV-FF4D57?style=for-the-badge&logo=youtube&logoColor=white)](#)
-  [![Platform](https://img.shields.io/badge/Google_TV-FF4D57?style=for-the-badge&logo=googletv&logoColor=white)](#)
+[![Release](https://img.shields.io/github/v/release/SuitedTom/tobuzzTV-releases?style=for-the-badge&labelColor=333333&label=Release&color=000000&logo=github)](https://github.com/SuitedTom/tobuzzTV-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/SuitedTom/tobuzzTV-releases/total?style=for-the-badge&labelColor=333333&label=Downloads&color=000000)](https://github.com/SuitedTom/tobuzzTV-releases/releases)
 
-  [Download](#-download) · [Features](#-features) · [Installation](#-installation) · [FAQ](#-faq) · [Disclaimer](#️-disclaimer)
+![Android](https://img.shields.io/badge/Android_7.0%2B-000000?style=for-the-badge&logo=android&logoColor=white)
+![Android TV](https://img.shields.io/badge/Android_TV-000000?style=for-the-badge&logo=android&logoColor=white)
+![Google TV](https://img.shields.io/badge/Google_TV-000000?style=for-the-badge&logo=googletv&logoColor=white)
+
+<br>
+
+[![Download APK](https://img.shields.io/badge/Download-Latest_APK-000000?style=for-the-badge&logo=android&logoColor=white)](https://github.com/SuitedTom/tobuzzTV-releases/releases/latest)
+
+**[Features](#features)** &nbsp;·&nbsp; **[Install](#installation)** &nbsp;·&nbsp; **[Verify](#verify-your-download)** &nbsp;·&nbsp; **[FAQ](#faq)** &nbsp;·&nbsp; **[Disclaimer](#disclaimer)**
+
 </div>
 
 ---
 
-## 🎬 Overview
+## About
 
-This repository ("tobuzzTV-releases") is the official distribution channel for the signed tobuzzTV APK.
-
-It does not contain the application's source code. It exists as a trusted, verifiable place to download the official release and provide the metadata used by tobuzzTV's built-in update system.
+tobuzzTV is a free streaming app for Android. It brings movies, shows, anime and live sports into one place, with a layout that feels right whether you're using a touchscreen or a remote.
 
 > [!NOTE]
-> Looking for the application source code rather than the downloadable build? This repository is the release and update channel only.
+> This repository is where official builds and updates are published. The app's source code is not included here.
 
----
+<!--
+## Screenshots
 
-## ✨ Features
+Add your images to readme-images/, then remove this comment wrapper.
 
-- 📱 Adaptive UI, optimized layouts for Mobile, Tablet, Android TV, and Google TV
-- 🔀 Provider resolution & stream aggregation, multi-provider playback pipeline with automated fallback recovery and stream ranking
-- ▶️ Native Media3 ExoPlayer engine, fullscreen playback supporting HLS (`.m3u8`) and progressive MP4 streams, with custom controls, quality selection, audio/subtitle track switching, and gesture/D-pad navigation
-- 📺 Picture-in-Picture (PiP), seamless background playback while navigating the app
-- 📋 Continue Watching & My List, local persistence for bookmarked media and watch progress, with automatic resume
-- ⬇️ In-app GitHub updates, background update checks against this repository, with SHA-256 validation, device resolution, and Android `PackageInstaller` integration
+<div align="center">
 
----
+| Home | Details | Player |
+|:---:|:---:|:---:|
+| <img src="readme-images/home.png" width="240"> | <img src="readme-images/details.png" width="240"> | <img src="readme-images/player.png" width="240"> |
 
-## ⬇️ Download
+</div>
+-->
 
-### Latest Release
+## Features
 
-Download the latest official release from:
+### Watch
 
-**[⬇️ Download the latest release](https://github.com/SuitedTom/tobuzzTV-releases/releases/latest)**
+| | |
+|:--|:--|
+| **Movies and TV** | Browse, search and play in one place |
+| **Anime** | Sub and dub |
+| **Live sports** | Watch matches as they happen |
+| **Reliable playback** | Multiple servers with automatic fallback |
+| **Player** | Quality, audio and subtitle selection, Picture-in-Picture, autoplay next episode |
 
-tobuzzTV is distributed as a single APK that works across phones, tablets, Android TV, and Google TV.
+### Your library
 
----
+| | |
+|:--|:--|
+| **Continue Watching** | Pick up where you left off |
+| **My List** | Sort your saves into categories |
+| **Profiles** | Everyone in the house gets their own |
+| **Subtitles** | Styling saved for each profile |
+| **Backup** | Export and restore your data |
 
-## 🔄 Automatic Releases & Updates
+### On the big screen
 
-tobuzzTV uses GitHub Releases as its official distribution system.
+| | |
+|:--|:--|
+| **Remote friendly** | Full D-pad control |
+| **Navigation** | Customize it the way you like |
+| **Layout** | Designed for TV, not stretched from a phone |
 
-When a new release is published:
+## Supported devices
 
-1. The release is published to this repository.
-2. The official APK build is attached to the release.
-3. Release metadata and checksum are published alongside the build.
-4. tobuzzTV checks this repository for newer versions.
-5. The update can be downloaded and installed directly through the app.
+| Device | Controls |
+|:--|:--|
+| Android phone | Touch |
+| Android tablet | Touch |
+| Android TV | Remote |
+| Google TV | Remote |
+
+## Installation
+
+One APK works on every supported device, so there's nothing to pick. You'll need **Android 7.0 or newer**.
+
+<details open>
+<summary><b>Phone or tablet</b></summary>
+<br>
+
+1. Download the APK from the [latest release](https://github.com/SuitedTom/tobuzzTV-releases/releases/latest).
+2. Open the file.
+3. If Android asks, allow installs from your browser or file manager.
+4. Tap **Install**, then open tobuzzTV.
+
+</details>
+
+<details>
+<summary><b>Android TV or Google TV</b></summary>
+<br>
+
+1. Get the APK onto your TV, either by downloading it there or transferring it.
+2. Open it with a file manager or your usual sideloading tool.
+3. Install and launch tobuzzTV.
+
+</details>
 
 > [!TIP]
-> You can always find the newest official build at [Releases → Latest](https://github.com/SuitedTom/tobuzzTV-releases/releases/latest).
+> Already installed? The app checks for new versions on its own. You can also check any time from **Settings > Check for Updates**.
 
----
+## Verify your download
 
-## 📲 Installation
+Each release includes a `.sha256` file. Run the command for your system and make sure the result matches.
 
-1. Open the [latest release](https://github.com/SuitedTom/tobuzzTV-releases/releases/latest).
-2. Download the APK.
-3. On Android, allow your browser or file manager to install apps from unknown sources if prompted.
-4. Open the downloaded APK.
-5. Follow the Android installation prompt.
-6. Launch tobuzzTV and complete first-time setup.
+<details>
+<summary><b>Windows (PowerShell)</b></summary>
 
-### Android TV / Google TV
-
-For Android TV and Google TV:
-
-1. Open the [latest release](https://github.com/SuitedTom/tobuzzTV-releases/releases/latest) on a compatible device or transfer the APK to the TV.
-2. Download the APK.
-3. Install it using your preferred file manager or sideloading method.
-4. Launch tobuzzTV.
-
----
-
-## 🔐 Verifying Your Download
-
-Every release includes a `.sha256` checksum file for verifying the downloaded APK.
-
-**Windows, PowerShell**
 ```powershell
 Get-FileHash .\tobuzz-tv-<version>.apk -Algorithm SHA256
 ```
 
-**macOS / Linux**
+</details>
+
+<details>
+<summary><b>macOS</b></summary>
+
 ```bash
 shasum -a 256 tobuzz-tv-<version>.apk
 ```
 
-Compare the resulting hash with the value in the `.sha256` file attached to that release.
+</details>
+
+<details>
+<summary><b>Linux</b></summary>
+
+```bash
+sha256sum tobuzz-tv-<version>.apk
+```
+
+</details>
 
 > [!IMPORTANT]
-> Always verify that the checksum corresponds to the exact APK you downloaded and that you obtained it from the official tobuzzTV GitHub Releases repository.
+> Only install APKs downloaded from this repository's Releases page.
 
----
+## FAQ
 
-## 🆕 Updates
-
-tobuzzTV includes an integrated update checker.
-
-The application checks the official:
-
-`SuitedTom/tobuzzTV-releases`
-
-repository for newer releases and uses the published release metadata to determine whether an update is available.
-
-You can also manually check from:
-
-`Settings → Check for updates`
-
-When an update is available, tobuzzTV can download and install it directly.
-
----
-
-## ❓ FAQ
-
-**Does this repository contain the app's source code?**
-
-No.
-
-This repository is the official release and distribution repository for tobuzzTV. The application source code is maintained separately.
-
-**Which APK should I download?**
-
-tobuzzTV is distributed as a single APK, so there's nothing to choose between. Just download the latest release.
-
-**Is tobuzzTV free?**
-
-Yes. tobuzzTV is provided as a free application.
-
-**Does tobuzzTV host the media?**
-
-No.
-
-tobuzzTV acts as an aggregator and playback application. It does not host, upload, or directly distribute the media made available through third-party sources.
-
-**Is this app made with AI?**
-
+<details>
+<summary><b>Is it free?</b></summary>
+<br>
 Yes.
+</details>
 
-**If so, why is the source code private?**
+<details>
+<summary><b>Does tobuzzTV host any media?</b></summary>
+<br>
+No. It finds and plays content from third-party sources. Nothing is hosted or uploaded by tobuzzTV.
+</details>
 
-No reason.
+<details>
+<summary><b>Where can I find older versions?</b></summary>
+<br>
 
-**Where can I find previous versions?**
+On the [Releases page](https://github.com/SuitedTom/tobuzzTV-releases/releases).
 
-All published versions are available on the [GitHub Releases page](https://github.com/SuitedTom/tobuzzTV-releases/releases).
+</details>
 
----
+<details>
+<summary><b>Is the source code available here?</b></summary>
+<br>
+No. This repository is only for releases.
+</details>
 
-## ⚠️ Disclaimer
+<details>
+<summary><b>Was this app made with AI?</b></summary>
+<br>
+Yes.
+</details>
 
-> [!IMPORTANT]
-> tobuzzTV aggregates and links to content from third-party sources. It does not host, own, or upload any media itself.
+## Disclaimer
 
-- **User responsibility**: you are responsible for how you use the application and for complying with the laws and copyright rules that apply in your jurisdiction.
-- **No liability**: there is no liability accepted for misuse of the application or for content made available by third-party sources.
-- **Third-party sources**: any source integrated into the application is operated independently of tobuzzTV.
-- **Content availability**: third-party sources may become unavailable, change, or be removed without notice.
-- **Copyright**: tobuzzTV does not claim ownership of third-party content accessible through the application.
+> [!WARNING]
+> tobuzzTV does not host, own or upload any of the content available through it. Third-party sources are run independently and may change or disappear without notice. You are responsible for how you use the app and for following the laws where you live. The developer accepts no liability for misuse or for third-party content.
 
----
+## License
 
-## 📜 License
-
-This repository is licensed under the MIT License.
-
-See [`LICENSE`](LICENSE) for the full license text.
-
-> [!NOTE]
-> The license for this release/distribution repository does not automatically determine the licensing terms of the tobuzzTV application or third-party services and content. Refer to the application's source repository for its applicable software license.
-
----
-
-## 🔗 Links
-
-- [⬇️ Latest Release](https://github.com/SuitedTom/tobuzzTV-releases/releases/latest)
+The [MIT License](LICENSE) applies to this repository. It does not cover third-party services or content.
