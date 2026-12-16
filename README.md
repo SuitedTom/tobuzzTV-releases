@@ -2,7 +2,12 @@
 
 <img src="readme-images/flag.png" width="560" alt="The tobuzzTV captain holding a pirate flag">
 
-<h1><img src="readme-images/app-icon.png" width="44" align="center" alt=""> tobuzzTV</h1>
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="readme-images/title-dark.png">
+    <img src="readme-images/title-light.png" height="56" alt="tobuzzTV">
+  </picture>
+</h1>
 
 ### Movies, TV shows, anime and live sports on your phone, tablet or TV
 
