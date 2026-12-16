@@ -1,21 +1,21 @@
 <div align="center">
 
-<img src="readme-images/flag.png" width="460" alt="tobuzzTV pirate flag">
+<img src="readme-images/flag.png" width="560" alt="The tobuzzTV captain holding a pirate flag">
 
 # tobuzzTV
 
 ### Movies, TV shows, anime and live sports on your phone, tablet or TV
 
-[![Release](https://img.shields.io/github/v/release/SuitedTom/tobuzzTV-releases?style=for-the-badge&labelColor=333333&label=Release&color=000000&logo=github)](https://github.com/SuitedTom/tobuzzTV-releases/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/SuitedTom/tobuzzTV-releases/total?style=for-the-badge&labelColor=333333&label=Downloads&color=000000)](https://github.com/SuitedTom/tobuzzTV-releases/releases)
+[![Release](https://img.shields.io/github/v/release/SuitedTom/tobuzzTV-releases?style=for-the-badge&labelColor=0133AF&label=Release&color=0042ED&logo=github)](https://github.com/SuitedTom/tobuzzTV-releases/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/SuitedTom/tobuzzTV-releases/total?style=for-the-badge&labelColor=0133AF&label=Downloads&color=0042ED)](https://github.com/SuitedTom/tobuzzTV-releases/releases)
 
-![Android](https://img.shields.io/badge/Android_7.0%2B-000000?style=for-the-badge&logo=android&logoColor=white)
-![Android TV](https://img.shields.io/badge/Android_TV-000000?style=for-the-badge&logo=android&logoColor=white)
-![Google TV](https://img.shields.io/badge/Google_TV-000000?style=for-the-badge&logo=googletv&logoColor=white)
+![Android](https://img.shields.io/badge/Android_7.0%2B-0042ED?style=for-the-badge&logo=android&logoColor=white)
+![Android TV](https://img.shields.io/badge/Android_TV-0042ED?style=for-the-badge&logo=android&logoColor=white)
+![Google TV](https://img.shields.io/badge/Google_TV-0042ED?style=for-the-badge&logo=googletv&logoColor=white)
 
 <br>
 
-[![Download APK](https://img.shields.io/badge/Download-Latest_APK-000000?style=for-the-badge&logo=android&logoColor=white)](https://github.com/SuitedTom/tobuzzTV-releases/releases/latest)
+[![Download APK](https://img.shields.io/badge/Download-Latest_APK-0042ED?style=for-the-badge&logo=android&logoColor=white)](https://github.com/SuitedTom/tobuzzTV-releases/releases/latest)
 
 **[Features](#features)** &nbsp;·&nbsp; **[Install](#installation)** &nbsp;·&nbsp; **[Verify](#verify-your-download)** &nbsp;·&nbsp; **[FAQ](#faq)** &nbsp;·&nbsp; **[Disclaimer](#disclaimer)**
 
@@ -46,42 +46,12 @@ Add your images to readme-images/, then remove this comment wrapper.
 
 ## Features
 
-### Watch
-
-| | |
-|:--|:--|
-| **Movies and TV** | Browse, search and play in one place |
-| **Anime** | Sub and dub |
-| **Live sports** | Watch matches as they happen |
-| **Reliable playback** | Multiple servers with automatic fallback |
-| **Player** | Quality, audio and subtitle selection, Picture-in-Picture, autoplay next episode |
-
-### Your library
-
-| | |
-|:--|:--|
-| **Continue Watching** | Pick up where you left off |
-| **My List** | Sort your saves into categories |
-| **Profiles** | Everyone in the house gets their own |
-| **Subtitles** | Styling saved for each profile |
-| **Backup** | Export and restore your data |
-
-### On the big screen
-
-| | |
-|:--|:--|
-| **Remote friendly** | Full D-pad control |
-| **Navigation** | Customize it the way you like |
-| **Layout** | Designed for TV, not stretched from a phone |
-
-## Supported devices
-
-| Device | Controls |
-|:--|:--|
-| Android phone | Touch |
-| Android tablet | Touch |
-| Android TV | Remote |
-| Google TV | Remote |
+<p align="center">
+<img src="readme-images/card-watch.png" width="410" alt="Watch: movies and TV shows, anime in sub and dub, live sports, backup servers if one fails">
+<img src="readme-images/card-player.png" width="410" alt="Player: quality and audio choice, subtitles styled your way, Picture-in-Picture, autoplay next episode">
+<img src="readme-images/card-library.png" width="410" alt="Library: Continue Watching, My List with categories, a profile for everyone, backup and restore">
+<img src="readme-images/card-tv.png" width="410" alt="On TV: full remote control, customizable navigation, layouts made for TV, Android TV and Google TV">
+</p>
 
 ## Installation
 
@@ -150,7 +120,7 @@ sha256sum tobuzz-tv-<version>.apk
 <details>
 <summary><b>Is it free?</b></summary>
 <br>
-Yes.
+Yes, forever. This will never change.
 </details>
 
 <details>
