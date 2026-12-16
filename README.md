@@ -124,6 +124,12 @@ Yes, forever. This will never change.
 </details>
 
 <details>
+<summary><b>Does it have ads?</b></summary>
+<br>
+No. The app is completely ad-free.
+</details>
+
+<details>
 <summary><b>Does tobuzzTV host any media?</b></summary>
 <br>
 No. It finds and plays content from third-party sources. Nothing is hosted or uploaded by tobuzzTV.
